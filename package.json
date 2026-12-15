@@ -1,0 +1,13 @@
+{
+  "name": "wagetrack",
+  "version": "1.0.0",
+  "description": "``` backend/   Express + Mongoose   routes → controllers → services → models frontend/  React (Vite) + Recharts ```",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
